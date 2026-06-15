@@ -1,0 +1,4 @@
+# No external libraries are strictly required for this project beyond numpy.
+# numpy is a fundamental library for numerical operations in Python.
+# Install using: pip install -r requirements.txt
+numpy
